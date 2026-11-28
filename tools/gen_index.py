@@ -53,7 +53,7 @@ out = ['<?xml version="1.0" encoding="utf-8"?>',
        '        <link rel="website">https://github.com/%s</link>' % OWNER_REPO,
        '      </metadata>',
        '      <version name="%s" author="%s" time="%s">' % (tag("version"), escape(tag("author")), now),
-       '        <changelog><![CDATA[%s]]></changelog>' % tag("changelog")]
+       '        <changelog><![CDATA[%s]]></changelog>' % (tag("changelog") or "\n".join(l for l in block("changelog") if l.strip()))]
 for f in sources:
     out.append('        <source main="main" file="%s">%s</source>' % (escape(f), escape(url(f))))
 out += ['      </version>', '    </reapack>', '  </category>',

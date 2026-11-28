@@ -82,5 +82,10 @@ Built with Claude. I mostly said "make it bigger."
 
 *A fan-made parody. Not affiliated with or endorsed by NBC, Universal or The Office.*
 
+## Development
+Sources live in `src/`; `Munder Difflin/` is build output. See [CLAUDE.md](CLAUDE.md) for the
+build, test and release commands, and [docs/](docs/overview.md) for architecture, tool notes,
+design rules and the decision log.
+
 ## License
 [MIT](LICENSE)
